@@ -8,7 +8,7 @@
 - [x] Positionnement visible : « Atelier web en France » à la place de « en Ardèche »
 - [ ] Domaine georgette-atelier-web.fr : à connecter par Anna elle-même (Réglages du projet → Domaines)
 - [x] Canonical, sitemap et données structurées sur georgette-atelier-web.fr
-- [ ] Attendu : numéro SIRET dès réception
+- [x] SIRET reçu : 132 923 780 00010 ; code d'activité 6201Z ajouté aux mentions légales
 - [x] Passer en 5 pages (accueil, offres, référencement & maintenance, réalisations, contact) + sitemap
 - [ ] Attendu : citations des témoignages (école et Aetius)
 - [ ] Vérifier que la boîte contact@georgette-atelier-web.fr reçoit bien les messages
